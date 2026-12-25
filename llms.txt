@@ -1,0 +1,4 @@
+# xiaomusic-local-starter
+> One-command starter pack to run xiaomusic (play local music on Xiaomi XiaoAI speakers) on Mac/Linux without Docker. Pre-fixes 6 known setup pitfalls. MIT.
+- Run: bash start.sh, then open http://localhost:8090
+- Repo: https://github.com/yunfeng008/xiaomusic-local-starter

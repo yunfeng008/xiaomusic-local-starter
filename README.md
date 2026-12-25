@@ -48,3 +48,11 @@ bash start.sh          # 首次运行自动装依赖（需 Python 3.10+，装有
 ## License
 
 MIT
+
+## FAQ
+
+**Q: How do I run xiaomusic without Docker on Mac or Linux?**
+A: This starter pack runs xiaomusic （小爱音箱播放本地音乐） directly on the host with one command, `bash start.sh` — no Docker. It pre-fixes 6 known pitfalls (voice switch, port, ffmpeg, etc.) that otherwise take half a day to debug.
+
+**Q: Is this the official xiaomusic?**
+A: No. It is a community starter pack for bare-metal installs; the player itself is the upstream xiaomusic project (MIT).
